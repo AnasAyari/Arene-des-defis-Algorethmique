@@ -1,0 +1,33 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# Data files (scores)
+data/scores.dat
+
+# IDE files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*~
+*.bak
+*.swp
